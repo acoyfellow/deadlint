@@ -27,9 +27,9 @@
 // A method is reported DEAD only if BOTH signals turn up zero in-repo
 // references outside the declaration itself.
 
-import { Node, Project, SyntaxKind, type ClassDeclaration, type MethodDeclaration } from "ts-morph";
-import { dirname, join, resolve, relative } from "node:path";
-import { readFileSync, readdirSync, statSync } from "node:fs";
+import { Node, Project, type ClassDeclaration, type MethodDeclaration } from "ts-morph";
+import { join } from "node:path";
+import { readFileSync, readdirSync } from "node:fs";
 import type { DeadRpcFinding, RunOptions } from "./types.ts";
 
 // Extensions of companion files that may contain calls to TypeScript class
@@ -392,7 +392,3 @@ export const __internals = {
   ALWAYS_LIVE_METHODS,
   TOKEN_GREP_BLOCKLIST,
 };
-// dirname/SyntaxKind imported above are currently unused; keep imports to
-// anchor types if tests grow.
-void dirname;
-void SyntaxKind;
