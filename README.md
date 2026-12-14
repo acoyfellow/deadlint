@@ -32,7 +32,7 @@ ones are actually unreachable.
 ## What it found, on real repos
 
 ```text
-$ npx deadlint ./artifacts
+$ npx github:acoyfellow/deadlint ./artifacts
 deadlint report — ./artifacts
 
 Dead RPC methods (1)
@@ -63,10 +63,10 @@ that nothing called for months. `readBlob` / `readTree` / `readCommit` were
 
 ```bash
 # one-off
-npx deadlint /path/to/your/repo
+npx github:acoyfellow/deadlint /path/to/your/repo
 
 # global
-npm i -g deadlint
+npm i -g github:acoyfellow/deadlint
 deadlint /path/to/your/repo
 ```
 
